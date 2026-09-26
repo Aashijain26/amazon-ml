@@ -1,0 +1,49 @@
+[
+  {
+    "strategy": "1_TokenPair_Addr",
+    "blocking_recall": 0.7677,
+    "s2_blocking_recall": 0.7644,
+    "s3_blocking_recall": 0.7709,
+    "mean_candidates_per_s1": 360.4,
+    "median_candidates_per_s1": 16,
+    "p95_candidates_per_s1": 2055,
+    "maximum_candidates_per_s1": 4400,
+    "total_candidate_pairs": 36042,
+    "gt_pairs_recalled": 271,
+    "gt_pairs_missed": 82,
+    "execution_time_sec": 677.1
+  },
+  {
+    "strategy": "2_TokenTriple",
+    "blocking_recall": 0.4051,
+    "s2_blocking_recall": 0.3851,
+    "s3_blocking_recall": 0.4246,
+    "mean_candidates_per_s1": 96.7,
+    "median_candidates_per_s1": 3,
+    "p95_candidates_per_s1": 407,
+    "maximum_candidates_per_s1": 2542,
+    "total_candidate_pairs": 9667,
+    "gt_pairs_recalled": 143,
+    "gt_pairs_missed": 210,
+    "execution_time_sec": 677.1
+  },
+  {
+    "strategy": "3_RawUnion_E_B",
+    "blocking_recall": 0.7705,
+    "s2_blocking_recall": 0.7644,
+    "s3_blocking_recall": 0.7765,
+    "mean_candidates_per_s1": 450.5,
+    "median_candidates_per_s1": 18,
+    "p95_candidates_per_s1": 3071,
+    "maximum_candidates_per_s1": 4456,
+    "total_candidate_pairs": 45053,
+    "gt_pairs_recalled": 272,
+    "gt_pairs_missed": 81,
+    "execution_time_sec": 677.1
+  },
+  {
+    "strategy": "4_FilteredUnion",
+    "failed": true,
+    "note": "requires re-stream"
+  }
+]

@@ -7,6 +7,8 @@ dataset/
 scratch/
 reports/temp*
 reports/*.parquet
+*.parquet
+*.duckdb
 
 # Models (binary/large)
 models/

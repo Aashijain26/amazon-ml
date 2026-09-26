@@ -1,0 +1,44 @@
+[
+  {
+    "strategy": "A_Token_Pair",
+    "failed": true
+  },
+  {
+    "strategy": "B_Token_Triple",
+    "failed": false,
+    "blocking_recall": 0.4051,
+    "s2_blocking_recall": 0.3851,
+    "s3_blocking_recall": 0.4246,
+    "mean_candidates_per_s1": 96.7,
+    "median_candidates_per_s1": 3,
+    "p90_candidates_per_s1": 195,
+    "p95_candidates_per_s1": 407,
+    "maximum_candidates_per_s1": 2542,
+    "total_candidate_pairs": 9667,
+    "execution_time_sec": 381.0,
+    "gt_pairs_evaluated": 353
+  },
+  {
+    "strategy": "C_Prefix_Token",
+    "failed": true
+  },
+  {
+    "strategy": "E_Token_Pair_AddrSignal",
+    "failed": false,
+    "blocking_recall": 0.7677,
+    "s2_blocking_recall": 0.7644,
+    "s3_blocking_recall": 0.7709,
+    "mean_candidates_per_s1": 360.4,
+    "median_candidates_per_s1": 16,
+    "p90_candidates_per_s1": 1475,
+    "p95_candidates_per_s1": 2055,
+    "maximum_candidates_per_s1": 4400,
+    "total_candidate_pairs": 36042,
+    "execution_time_sec": 443.4,
+    "gt_pairs_evaluated": 353
+  },
+  {
+    "strategy": "D_Ngram_Pairs",
+    "failed": true
+  }
+]
