@@ -1,0 +1,23 @@
+# Datasets
+dataset/
+*.zip
+*.tar.gz
+
+# Scratch and intermediate artifacts
+scratch/
+reports/temp*
+reports/*.parquet
+
+# Models (binary/large)
+models/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.ipynb_checkpoints/
